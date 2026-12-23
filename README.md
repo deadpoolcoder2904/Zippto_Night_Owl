@@ -15,7 +15,7 @@ Zippto, a 10-minute grocery app, launched midnight to 4 AM delivery in 4 cities 
 | Contribution margin per order | -₹21.52 | ₹97.17 |
 | Refund rate | 2.719% | 1.810% |
 
-- Night orders are 16.89% of all orders, and 85.72% of night customers ordered at night at least twice.
+- Night orders are 16.89% of all orders, and 85.72% of night customers ordered at night at least twice,
 - Free delivery lifted night orders per user by 14.85%, but the lift fell to almost zero by week 8.
 - Hyderabad has the worst night margin, at -₹52.14 per order.
 - Margin does not deduct refunds. Deducting them in full gives -₹34.44 per night order.
