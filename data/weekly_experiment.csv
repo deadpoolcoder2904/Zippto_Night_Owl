@@ -1,0 +1,17 @@
+week,experiment_group,night_orders_per_user
+1,control,0.0794
+1,free_delivery,0.1084
+2,control,0.0789
+2,free_delivery,0.1003
+3,control,0.0851
+3,free_delivery,0.0954
+4,control,0.079
+4,free_delivery,0.0904
+5,control,0.0801
+5,free_delivery,0.0883
+6,control,0.0815
+6,free_delivery,0.0917
+7,control,0.0819
+7,free_delivery,0.088
+8,control,0.0843
+8,free_delivery,0.0842

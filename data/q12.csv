@@ -1,0 +1,3 @@
+experiment_group,per_user,users,night_orders,lift_pct
+control,0.6501291742416994,20902,13589.0,0.0
+free_delivery,0.74670584889563,21098,15754.0,14.85

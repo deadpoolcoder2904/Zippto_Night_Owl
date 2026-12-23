@@ -1,0 +1,5 @@
+experiment_group,daypart,orders,margin_per_order,margin_per_user
+control,day,71512,96.9,331.54
+control,night,13589,61.99,40.3
+free_delivery,day,72871,97.44,336.55
+free_delivery,night,15754,37.26,27.82
